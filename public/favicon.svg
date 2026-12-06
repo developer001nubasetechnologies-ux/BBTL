@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF2442"/>
+      <stop offset="100%" stop-color="#B80614"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4 L56 14 L50 44 L32 60 L14 44 L8 14 Z" fill="#0A0E11" stroke="#F5B81C" stroke-width="3"/>
+  <path d="M32 9 L51 17 L46 41 L32 54 L18 41 L13 17 Z" fill="url(#g)"/>
+  <text x="32" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="900" font-size="11" letter-spacing="0.5">PIZZA</text>
+  <text x="32" y="40" text-anchor="middle" fill="#F5B81C" font-family="Arial, sans-serif" font-weight="800" font-size="8.5" letter-spacing="0.4">MAKER</text>
+</svg>

@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #171C21;
+    background-color: #0A0E11;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-script {
+  font-family: 'Kaushan Script', cursive;
+}
+
+.font-display {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Exact PDF Bento Card Frame: dark border + crimson offset lip on right & bottom */
+.bento-card-frame {
+  border: 2px solid #23252A;
+  box-shadow: 4px 4px 0px #C8081E;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bento-card-frame:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #E50E28;
+}
+
+/* Subtle glowing header CTA */
+.btn-order-glow {
+  background: linear-gradient(180deg, #FF1D42 0%, #E60E30 100%);
+  box-shadow: 0 4px 18px rgba(242, 19, 54, 0.45);
+}
+
+.btn-order-glow:hover {
+  background: linear-gradient(180deg, #FF3355 0%, #F01235 100%);
+  box-shadow: 0 6px 24px rgba(242, 19, 54, 0.65);
+}
+
+/* Floating bottom-left DOWNLOAD APP neon red pill from PDF */
+.btn-download-pill {
+  background: linear-gradient(180deg, #E3122B 0%, #B9071C 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 22px rgba(235, 20, 48, 0.8), 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.btn-download-pill:hover {
+  background: linear-gradient(180deg, #F51934 0%, #CE0A21 100%);
+  box-shadow: 0 0 28px rgba(255, 34, 62, 0.95), 0 6px 18px rgba(0, 0, 0, 0.6);
+}
